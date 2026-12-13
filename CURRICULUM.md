@@ -38,6 +38,7 @@
 - [ ] 4-5 第4部の総合問題(sql-practice-advanced で腕試し)
 
 ## 第5部 インデックスと性能
+予習メモ: `notes/index-basics.md`
 - [ ] 5-1 100万行のテーブルで遅いクエリを体験する
 - [ ] 5-2 EXPLAINの読み方
 - [ ] 5-3 B-treeの仕組み
